@@ -1,5 +1,24 @@
 [
   {
+    "id": "xmas-2026-atlasmcp",
+    "hash": "xmas-2026-atlasmcp",
+    "audience": "free",
+    "start": "2026-12-20",
+    "end": "2027-01-10 23:59:59",
+    "dismissible": 1,
+    "allowed_sites": [],
+    "color": "#ffffff",
+    "backgroundColor": "#111827",
+    "wrapperPadding": "20px 24px",
+    "content": "<div style=\"text-align:left\"><p style=\"margin:0 0 8px\"><span style=\"display:inline-block;background:#f97316;color:#111827;font-weight:700;font-size:12px;padding:2px 10px;border-radius:999px\">Christmas &amp; New Year Sale &middot; until 10 Jan</span></p><p style=\"margin:0 0 6px;font-size:18px;font-weight:700;color:#ffffff\">30% off AtlasMCP Pro</p><p style=\"margin:0;color:#ffffff\">The Shopping Assistant for your store, plus finer access controls for your AI connections. Monthly, yearly and lifetime plans, for new customers on the first payment. Use code <code style=\"background:#ffffff;color:#111827;font-weight:700;font-size:14px;padding:3px 8px;border-radius:4px\">XMAS2026</code> at checkout.</p></div>",
+    "button": {
+      "label": "Claim 30% off",
+      "url": "https://atlasaidev.com/deals/?utm_source=ai-workflow-automation-ai-agent-hub&utm_medium=plugin_admin&utm_campaign=christmas-2026&utm_content=notice_free",
+      "backgroundColor": "#f97316",
+      "color": "#111827"
+    }
+  },
+  {
     "id": "bfcm-2026-atlasmcp",
     "hash": "bfcm-2026-atlasmcp",
     "audience": "all",
